@@ -1,7 +1,6 @@
 # Musical Chair Havoc - Combat System Prototype
 
-Musical Chair Havoc (MCH) is an unreleased multiplayer combat project built in Roblox Studio. The game revolves around musical chairs, with combat being used to control opponents rather than eliminate them.
-
+Musical Chair Havoc (MCH) is an unreleased multiplayer combat project built in Roblox. The game revolves around musical chairs, with combat being used to control opponents rather than eliminate them.
 This repository serves as a technical showcase of selected systems developed for the project.
 
 ## Demonstration
